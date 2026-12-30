@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T17:21:48.160Z",
-  "total": 4,
+  "updatedAt": "2026-12-30T17:30:59.718Z",
+  "total": 6,
   "songs": [
     {
       "id": "jjU8nxc_1p8",
@@ -27,6 +27,20 @@
       "id": "SeTnqbFUJ4Q",
       "title": "LINA VELINA - 全切開リフト (prod.Dodge Noledge)［Official Music Video］",
       "channel": "LINA VELINA",
+      "genre": "Lo-Fi & Chill",
+      "lang": "jp"
+    },
+    {
+      "id": "kPa7bsKwL-c",
+      "title": "Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)",
+      "channel": "LadyGagaVEVO",
+      "genre": "Lo-Fi & Chill",
+      "lang": "en"
+    },
+    {
+      "id": "P7nWytByzug",
+      "title": "ファントムシータ『スイートピー』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
       "genre": "Lo-Fi & Chill",
       "lang": "jp"
     }
