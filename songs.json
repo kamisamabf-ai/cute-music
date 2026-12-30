@@ -1,48 +1,69 @@
 {
-  "updatedAt": "2026-12-30T17:30:59.718Z",
-  "total": 6,
+  "updatedAt": "2026-12-30T17:57:27.049Z",
+  "total": 9,
   "songs": [
     {
       "id": "jjU8nxc_1p8",
       "title": "LINA VELINA - PLATINUM MIC(prod.magu6)［Official Music Video］",
       "channel": "LINA VELINA",
-      "genre": "Lo-Fi & Chill",
+      "genre": "J-Pop & Asian",
       "lang": "en"
     },
     {
       "id": "1I4UntH6zQk",
       "title": "LINA VELINA - PINKPANTHER(prod.magu6)［Official Music Video］",
       "channel": "LINA VELINA",
-      "genre": "Lo-Fi & Chill",
+      "genre": "J-Pop & Asian",
       "lang": "en"
     },
     {
       "id": "Zb2sfmrjaak",
       "title": "Rino a.k.a. Pinky rat - ぬけがけBUNNY(feat.LINA VELINA)［Official Music Video］",
       "channel": "LINA VELINA",
-      "genre": "Lo-Fi & Chill",
+      "genre": "J-Pop & Asian",
       "lang": "jp"
     },
     {
       "id": "SeTnqbFUJ4Q",
       "title": "LINA VELINA - 全切開リフト (prod.Dodge Noledge)［Official Music Video］",
       "channel": "LINA VELINA",
-      "genre": "Lo-Fi & Chill",
+      "genre": "J-Pop & Asian",
       "lang": "jp"
     },
     {
       "id": "kPa7bsKwL-c",
       "title": "Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)",
       "channel": "LadyGagaVEVO",
-      "genre": "Lo-Fi & Chill",
+      "genre": "Global Hits",
       "lang": "en"
     },
     {
       "id": "P7nWytByzug",
       "title": "ファントムシータ『スイートピー』(OFFICIAL MUSIC VIDEO)",
       "channel": "ファントムシータ",
-      "genre": "Lo-Fi & Chill",
+      "genre": "J-Pop & Asian",
       "lang": "jp"
+    },
+    {
+      "id": "oC-GflRB0y4",
+      "title": "David Guetta & Showtek - Bad ft.Vassy (Lyrics Video)",
+      "channel": "David Guetta",
+      "genre": "Rap & Trap",
+      "lang": "en"
+    },
+    {
+      "id": "evJ6gX1lp2o",
+      "title": "Artemas - i like the way you kiss me (official music video)",
+      "channel": "Artemas",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "44UaY-AN6ho",
+      "title": "VØJ, Narvent - Memory Reboot (Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
     }
   ]
 }
