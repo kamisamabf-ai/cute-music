@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T17:57:27.049Z",
-  "total": 9,
+  "updatedAt": "2027-01-02T06:11:13.450Z",
+  "total": 220,
   "songs": [
     {
-      "id": "jjU8nxc_1p8",
-      "title": "LINA VELINA - PLATINUM MIC(prod.magu6)［Official Music Video］",
+      "id": "Zb2sfmrjaak",
+      "title": "Rino a.k.a. Pinky rat - ぬけがけBUNNY(feat.LINA VELINA)［Official Music Video］",
       "channel": "LINA VELINA",
       "genre": "J-Pop & Asian",
-      "lang": "en"
+      "lang": "jp"
     },
     {
       "id": "1I4UntH6zQk",
@@ -17,11 +17,11 @@
       "lang": "en"
     },
     {
-      "id": "Zb2sfmrjaak",
-      "title": "Rino a.k.a. Pinky rat - ぬけがけBUNNY(feat.LINA VELINA)［Official Music Video］",
+      "id": "jjU8nxc_1p8",
+      "title": "LINA VELINA - PLATINUM MIC(prod.magu6)［Official Music Video］",
       "channel": "LINA VELINA",
       "genre": "J-Pop & Asian",
-      "lang": "jp"
+      "lang": "en"
     },
     {
       "id": "SeTnqbFUJ4Q",
@@ -31,11 +31,109 @@
       "lang": "jp"
     },
     {
-      "id": "kPa7bsKwL-c",
-      "title": "Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)",
-      "channel": "LadyGagaVEVO",
-      "genre": "Global Hits",
-      "lang": "en"
+      "id": "H-1oG5U0NAo",
+      "title": "ファントムシータ『ゾクゾク』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "HvScug2tmfA",
+      "title": "ファントムシータ『魔性少女』OFFICIAL MUSIC VIDEO",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "jMsbCJ6NFS0",
+      "title": "ファントムシータ『おともだち』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "tJofqLSYjM8",
+      "title": "ファントムシータ『botばっか』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "wRQ7TpV0JSA",
+      "title": "ファントムシータ『キミと✕✕✕✕したいだけ』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "SaN-bqqMGr4",
+      "title": "ファントムシータ『花喰み』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "YDNMQiwTQn0",
+      "title": "ファントムシータ『すき、きらい』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "X7Ht9CULonY",
+      "title": "ファントムシータ『ホラークイーン』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "rknPHsYn4ks",
+      "title": "ファントムシータ【1st LIVE 2024「ハイネ」日本武道館公演】Tot Musica - Ado (Cover)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "XlXUb3qotsg",
+      "title": "【歌ってみた】「ウタカタララバイ」(Ado Cover) - ファントムシータ 百花",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "Z-N0frXwQE4",
+      "title": "ファントムシータ『にんぎょひめのうた』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "wg71amM8LUo",
+      "title": "ファントムシータ『薔薇色の月』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "OY_NYjdTPhA",
+      "title": "ファントムシータ『ノア』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "1aay0FuU_98",
+      "title": "ファントムシータ『そっくりさん』（OFFICIAL MUSIC VIDEO）",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "zGTIPZuaoy4",
+      "title": "ファントムシータ『乙女心中』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
     },
     {
       "id": "P7nWytByzug",
@@ -45,22 +143,1401 @@
       "lang": "jp"
     },
     {
-      "id": "oC-GflRB0y4",
-      "title": "David Guetta & Showtek - Bad ft.Vassy (Lyrics Video)",
-      "channel": "David Guetta",
-      "genre": "Rap & Trap",
+      "id": "UxF_oP31U0M",
+      "title": "【歌ってみた】「レディメイド」（Ado Cover）- ファントムシータ 凛花",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "npygsyQAjNk",
+      "title": "ファントムシータ『HANAGATAMI』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "kGe-sxrAJIw",
+      "title": "ファントムシータ『もーいーかい？』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "ENU5-EykD5A",
+      "title": "ファントムシータ【1st LIVE 2024「ハイネ」日本武道館公演】サイレントマジョリティー - 欅坂46 (Cover)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "11knB_QDt7A",
+      "title": "ファントムシータ【1st LIVE 2024「ハイネ」日本武道館公演】キミと××××したいだけ",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "OrKQOFEtY-w",
+      "title": "【LIVE映像】「チョコレートメランコリー」@ファントムシータ 1st JAPAN TOUR「フレイム・メドゥーサ」",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "aNxf4F76vNc",
+      "title": "ファントムシータ【1ST WORLD TOUR \"Moth to a flame\"】おともだち",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "-UnQu9eGVIE",
+      "title": "【ライブ映像】ファントムシータ「botばっか」@東京ドーム (2025.11.11)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "UMz5vS5NWO4",
+      "title": "【歌ってみた】「ギラギラ」（Ado Cover）- ファントムシータ 美雨",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "whAExFG-YJg",
+      "title": "【ライブ映像】ファントムシータ「にんぎょひめのうた」@Zepp Haneda (2026.08.01)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "wP3Q3gqu4j8",
+      "title": "ファントムシータ『輪廻る』(OFFICIAL MUSIC VIDEO)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "kFCt5Kgc394",
+      "title": "ファントムシータ『すき、きらい』（Stage Performance Video)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "UxZfOz6g2Ng",
+      "title": "ファントムシータ『輪廻る』",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "2Ye1gXoTDQs",
+      "title": "【ライブ映像】ファントムシータ「ゾクゾク」@東京ドーム (2025.11.11)",
+      "channel": "ファントムシータ",
+      "genre": "J-Pop & Asian",
+      "lang": "jp"
+    },
+    {
+      "id": "BX0lKSa_PTk",
+      "title": "Oliver Tree & Robin Schulz - Miss You [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
       "lang": "en"
     },
     {
-      "id": "evJ6gX1lp2o",
-      "title": "Artemas - i like the way you kiss me (official music video)",
-      "channel": "Artemas",
+      "id": "8F2s8ivKXNY",
+      "title": "Oliver Tree - Life Goes On [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "NqpnbSFprB4",
+      "title": "Oliver Tree - Hurt [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "EBLF26-Irdc",
+      "title": "Oliver Tree - Miracle Man [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "FxG-7AsbjeI",
+      "title": "Oliver Tree - Let Me Down [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "R1JXxxm3thE",
+      "title": "OLIVER TREE & LITTLE BIG - TURN IT UP (FEAT. TOMMY CASH)",
+      "channel": "Little Big",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "5Og1N-BVSwg",
+      "title": "Oliver Tree & Little Big - The Internet [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "UEoU6VbHs2c",
+      "title": "Oliver Tree - Cowboys Don't Cry [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "_ocfE8Ua-7U",
+      "title": "Oliver Tree - All That x Alien Boy [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "U1vGosMScjM",
+      "title": "Oliver Tree - Cash Machine [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "3wLLgJ_a7Rs",
+      "title": "Oliver Tree - Alien Boy [Official Audio]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "2e54Oy_bqEk",
+      "title": "Oliver Tree - Life Goes On feat. Trippie Redd & Ski Mask (Official Music Video)",
+      "channel": "Lyrical Lemonade",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "20HK1Iktgj8",
+      "title": "Oliver Tree & David Guetta - Here We Go Again [Lyric Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "BLSRufOAHTQ",
+      "title": "Oliver Tree - I'm Gone [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "GVB5Ykj_ETw",
+      "title": "Oliver Tree - One & Only [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "9mAeFNERZoI",
+      "title": "Oliver Tree - Essence (feat. Super Computer) [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "pBKiHaU-CwQ",
+      "title": "Oliver Tree - Bounce [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "HRiwYDwagvs",
+      "title": "Oliver Tree - Bury Me Alive (Official Unofficial Music Video)",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "DR-Lfe56Ks0",
+      "title": "Oliver Tree - Life Goes On (Acoustic) [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Gpr5U0CQUZI",
+      "title": "Oliver Tree - With You [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "VWExRwlqlEs",
+      "title": "Oliver Tree - Alien Boy [Official Lyric Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "gvnTqNfVbng",
+      "title": "Oliver Tree - Swing & A Miss [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "H8QQHGupPrs",
+      "title": "Oliver Tree - Fuck [Official Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "VhX-MwB8ueE",
+      "title": "Oliver Tree - Freaks & Geeks [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "jOqVRruoIcU",
+      "title": "KSI feat. Oliver Tree - Voices (Official Video)",
+      "channel": "KSI Music",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "I5SkOMXLpi0",
+      "title": "Oliver Tree - Fairweather Friends [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "2X3hoF3DRVQ",
+      "title": "Oliver Tree - Suitcase Full of Cash [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "TIipwQUU9mc",
+      "title": "Oliver Tree - Joyride (Official Music Video)",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "dcNMXzZeomo",
+      "title": "Oliver Tree - Superhero (Official Unofficial Music Video)",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "cBT6vU55Gkg",
+      "title": "The Remarkable Life of Cornelius Cummings (Bounce x One & Only x With You) [Music Video]",
+      "channel": "Oliver Tree",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "tT5k_2ZcBYg",
+      "title": "Lil Yachty - Asshole ft. Oliver Tree (Official Video)",
+      "channel": "LilYachtyVEVO",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "43sVd39aiAw",
+      "title": "【Ado】Bad Apple!!",
+      "channel": "Eto",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "7F1ET2XHQfk",
+      "title": "KATSEYE (캣츠아이) \"PINKY UP\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "h-Y97xErGL8",
+      "title": "BTS (방탄소년단) 'SWIM' Official Performance Video",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "R2-yomhYAj4",
+      "title": "KATSEYE (캣츠아이) \"Gnarly\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "WMweEpGlu_U",
+      "title": "BTS (방탄소년단) 'Butter' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "b4iVv91Z6lY",
+      "title": "BTS (방탄소년단) ‘SWIM’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "j_Z3_4aFQxQ",
+      "title": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
+      "channel": "HYBE LABELS",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "gdZLi9oWNZg",
+      "title": "BTS (방탄소년단) 'Dynamite' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "bYg6aMDQ_TA",
+      "title": "KATSEYE (캣츠아이) \"Debut\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "y3rj2CDHF5c",
+      "title": "BTS (방탄소년단) 'Make It Right' Official MV (Vertical ver.)",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "zkQI78ankMU",
+      "title": "SANTOS BRAVOS \"KAWASAKI\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "GEk4jHwfFTA",
+      "title": "BTS (방탄소년단) ‘NORMAL’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "46h0LvDHgIs",
+      "title": "TUIDE (튜이드) ‘SUN KISS’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "mPVDGOVjRQ0",
+      "title": "BTS (방탄소년단) 'ON' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "_gyultVTesk",
+      "title": "BTS (방탄소년단) '2.0' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "diBO0gMuTXo",
+      "title": "BTS (방탄소년단) 'Hooligan' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "m7k9UMcHbr0",
+      "title": "KATSEYE (캣츠아이) \"Animal\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "Vk5-c_v4gMU",
+      "title": "ILLIT (아일릿) ‘Magnetic’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "pBuZEGYXA6E",
+      "title": "BTS (방탄소년단) 'IDOL' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "V2V9-9VhYJo",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "kTlv5_Bs8aw",
+      "title": "BTS (방탄소년단) 'MIC Drop (Steve Aoki Remix)' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "-bC4iak3kxg",
+      "title": "KATSEYE (캣츠아이) \"Gameboy” Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "l9CZykYZkOQ",
+      "title": "KATSEYE (캣츠아이) \"Touch\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "CuklIb9d3fI",
+      "title": "BTS (방탄소년단) 'Permission to Dance' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "4ujQOR2DMFM",
+      "title": "BTS (방탄소년단) '불타오르네 (FIRE)' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "_H043SYWpF4",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)’ Official MV (Performance ver.)",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "iy9qZR_OGa0",
+      "title": "Agust D '해금' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "jOTfBlKSQYY",
+      "title": "NewJeans (뉴진스) 'ETA' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "MBdVXkSdhwU",
+      "title": "BTS (방탄소년단) 'DNA' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "UNo0TG9LwwI",
+      "title": "정국 (Jung Kook) 'Standing Next to You' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "BflFNMl_UWY",
+      "title": "BTS (방탄소년단) 'Dynamite' Official MV (Choreography ver.)",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "GkG60kISnfc",
+      "title": "ILLIT (아일릿) 'jellyous’ Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "tAcKfnf0zv4",
+      "title": "정국 (Jung Kook) 'Hate You' Official Visualizer",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "kq6UVL3H6SI",
+      "title": "RM 'LOST!' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "kRpaqR5sbf0",
+      "title": "CORTIS (코르티스) 'TNT' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "is8UDe2PhKQ",
+      "title": "KATSEYE (캣츠아이) 'Hootie Frutti' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "9DwzBICPhdM",
+      "title": "BTS (방탄소년단) 'Not Today' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "CjnB56tSCQI",
+      "title": "KATSEYE (캣츠아이) \"Gabriela\" Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "-GQg25oP0S4",
+      "title": "SEVENTEEN (세븐틴) '손오공' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "QYm0hg80O8o",
+      "title": "SANTOS BRAVOS - \"WOW\" Official Visualizer",
+      "channel": "HYBE LABELS",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "42wfEs7oIP8",
+      "title": "CORTIS (코르티스) 'FaSHioN' Official MV",
+      "channel": "HYBE LABELS",
+      "genre": "J-Pop & Asian",
+      "lang": "kr"
+    },
+    {
+      "id": "YXxdETZ9npU",
+      "title": "NO BATIDÃO (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "6mWJ4FfNAYI",
+      "title": "MONTAGEM PEGADORA (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "dmur3cBdUHo",
+      "title": "MXZI - MONTAGEM TOMADA (Slowed + Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "qVuwUR5_FsE",
+      "title": "HEAVENLY JUMPSTYLE (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "F4BelR-nQhs",
+      "title": "Мэвл – Холодок (Ой детка между нами)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "57KetBnOvJY",
+      "title": "SEMPERO (Super Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "9jSq99uN7q0",
+      "title": "MATADORA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "pJgKpH448TM",
+      "title": "Amor Na Praia (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "V7WnvoFbcHI",
+      "title": "NO ERA AMOR (Super Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "nNUYfQu7vCY",
+      "title": "UdieNnx - STRUCT (Slowed + Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "8dOMXfWmghg",
+      "title": "FUNK ABNORMAL (ULTRA SLOWED)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "hcMP2raI_xI",
+      "title": "MONTAGEM DIREÇÃO (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "CKmaFXdlp0Y",
+      "title": "MONTAGEM DELÍRIO (Super Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "1Z0ACURnv1g",
+      "title": "MONTAGEM URANIUM (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "HlAUXoisjbQ",
+      "title": "Nakama, Mc Staff - MENTE MÁ (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Xt-roOq-3IE",
+      "title": "LOUCURA LETAL (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "0thUSckllI8",
+      "title": "h6itam · ICEDMANE · DYSMANE - CANTO DE LUNA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "kPf9i6Wef7M",
+      "title": "Sayfalse · Nulteex - AL NACER!",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "OXY6MVm4ens",
+      "title": "MONTAGEM XONADA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "daNqcK-COww",
+      "title": "MENTE MA (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "P0rAlSNV4CM",
+      "title": "MONTAGEM RUGADA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "XuWGCvITF20",
+      "title": "MXZI, Rushex - MONTAGEM BATCHI (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "7YzS9QQP1Dk",
+      "title": "Jmilton - Vem Vem (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "xjLDkbq1U8A",
+      "title": "Montagem Supersonic (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "CaoH6H64rBI",
+      "title": "Konfuz – Ратата (Mood video)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "KT5Ahb-ucE4",
+      "title": "MONTAGEM TENTANA (Ultra Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "7tETVbbWZ8o",
+      "title": "MONTAGEM COMA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "cosw4BAJc8I",
+      "title": "Мукка - Девочка с каре (CRANK Remix)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "WnGfwP8Yz58",
+      "title": "VAZIO ETERNO (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "qJvpd6O4I24",
+      "title": "VIOLENTO (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "BFU7hEYlvHI",
+      "title": "RUSSIAN HITS 2020 MIX | SUKA.",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "g5idrebJVQE",
+      "title": "NO BATIDÃO (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "gzLKSrZDqiM",
+      "title": "Naizi, Kirill Tilman - Тату (Премьера)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "fMJMypVqrpo",
+      "title": "Jmilton · Itamar Mc - Montagem Bandido (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "5JuT2QBk_bk",
+      "title": "MIA BOYKA - Самурай (Skazka Music Remix)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "ppeQ7pbo6Es",
+      "title": "MONTAGEM PERIGOSA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "KOzEuUv8JQA",
+      "title": "Дора - Дорадура (SAPRAN REMIX)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "MsGhyzKml5U",
+      "title": "TE CONOCÍ (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "eQ6HHprYPR4",
+      "title": "Nakama, Mc Staff, ΣP - DIA DELÍCIA (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "B091oc37QeY",
+      "title": "VOCE NA MIRA (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "SvUWlkowli4",
+      "title": "FUNK ABNORMAL (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "LoMNQ4QibVo",
+      "title": "MONTAGEM RITMADA",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "C2ae0ofVE4Y",
+      "title": "BATIDAO FUNK (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "IUq7xu6HtrI",
+      "title": "AKAI ( Slowed / Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "g1nKcjEosdc",
+      "title": "Дора - Втюрилась (Punkshow Remix)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "-CsQ-J_YcpY",
+      "title": "MONTAGEM TENTANA (Super Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "g5e-QrylgOM",
+      "title": "SEM CONTROLE (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "0ULxjTHztgM",
+      "title": "SIREN HEAD FUNK (Extended)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "kLLoIqw5J98",
+      "title": "MONTAGEM SANTA FE 2",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "bndI9IEyu5w",
+      "title": "NLO,  Mercury - Звездолёт (Премьера)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "UQ32RS8JYck",
+      "title": "TIKI TIKI (Slowed)",
+      "channel": "SUKA.",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "OVh0bMNSFss",
+      "title": "g3ox_em - GigaChad Theme (Phonk House Version)",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "c674lK90dYo",
+      "title": "g3ox_em, VØJ - GigaChad Theme (Retrowave Remix) [Official Music Video]",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Hu2n8POeIik",
+      "title": "g3ox_em - Turn Down for Phonk",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "eWe6g_nKAzI",
+      "title": "g3ox_em x COTIS - I Could Never Stay",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "kh6vVegm4vk",
+      "title": "g3ox_em - FUNK DO LALALA (Official Visualizer)",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Fk7cNbujqj0",
+      "title": "g3ox_em - Yin Yang",
+      "channel": "g3ox_em",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Pw-0pbY9JeU",
+      "title": "twenty one pilots - Ride (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "8mn-FFjIbo8",
+      "title": "twenty one pilots - My Blood (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "hMAPyGoqQVw",
+      "title": "twenty one pilots - Nico And The Niners (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "UOUBW8bkjQ4",
+      "title": "twenty one pilots - Jumpsuit (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "eJnQBXmZ7Ek",
+      "title": "twenty one pilots - Chlorine (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Io2hbcrAYBw",
+      "title": "twenty one pilots: The Hype (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "loOWKm8GW6A",
+      "title": "twenty one pilots - Level of Concern (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "FiXVRdotCEk",
+      "title": "Twenty One Pilots - Saturday (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "eNcvblM8-_o",
+      "title": "Twenty One Pilots - The Outside (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "2sBRnnnZyFw",
+      "title": "Twenty One Pilots - Choker (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "m0BFZkPsoWY",
+      "title": "Twenty One Pilots - Drag Path (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "mix9YfaaNa0",
+      "title": "Twenty One Pilots - Paladin Strait (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "YAmLMohrus4",
+      "title": "Twenty One Pilots - Backslide (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "TnoWOgAD054",
+      "title": "Twenty One Pilots - At The Risk Of Feeling Dumb (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "mREOvIgImmo",
+      "title": "Twenty One Pilots - Midwest Indigo (Official Video)",
+      "channel": "twenty one pilots",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "RDmPaIkYly4",
+      "title": "Kastuvas - Keep on Moving (feat. Emie)",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "K93aoj1edCQ",
+      "title": "Niklas Dee, BASTL, MORRES - We Found Love",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "zYzVDrASJ7Q",
+      "title": "Ari Abdul - BABYDOLL",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "DhJE8WWgtp4",
+      "title": "Ugg'A - Can't Get You Out Of My Head",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "_AL4IwHuHlY",
+      "title": "Pháo - 2 Phút Hơn (KAIZ Remix)",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "rmLtDQ2ztJE",
+      "title": "QUATTROTEQUE & Rayyea - E.T.",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "SFMAvAAqPxY",
+      "title": "Gaullin & Julian Perretta - Seven Nation Army",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "PFQ5oLEk-5Y",
+      "title": "UNDREAM - Monster (feat. IOVA)",
+      "channel": "Distraction",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "bLlrPtBb2qE",
+      "title": "Omido x Silent Child - Me & My Demons",
+      "channel": "Distraction",
       "genre": "Global Hits",
       "lang": "en"
     },
     {
       "id": "44UaY-AN6ho",
       "title": "VØJ, Narvent - Memory Reboot (Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "dE9B-oMNNAs",
+      "title": "VØJ, Narvent - Memory Reboot (Over Slowed | 4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "wL8DVHuWI7Y",
+      "title": "VØJ, Narvent - Memory Reboot (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "dJWFUBAUM0E",
+      "title": "Narvent - Fainted (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "izPATSdGxng",
+      "title": "Narvent - Fainted (Slowed | 4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "cIhNXNR27Sc",
+      "title": "Narvent - Her Eyes (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "A7rKh5BnXss",
+      "title": "VØJ, Narvent - Lost Memory (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "ShDMKnAxf0U",
+      "title": "VØJ, Narvent - Moonlit (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "GMaGokyeZ-A",
+      "title": "VØJ, Narvent - HEAR ME (Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "LmcgmbRf5Ts",
+      "title": "VØJ, Narvent, KoruSe - Euphoria (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "B5acreHEDxU",
+      "title": "Narvent, Pxlish Beatz - Daydream (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "uLT7DBMgD7g",
+      "title": "Narvent, Luneex - Calm Night (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "wyaKFGdlxuk",
+      "title": "Narvent, Nikkie - Memory (From \"Insomnia\" Album)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "_LSt1aKUBrg",
+      "title": "VØJ, Narvent - Memory Reboot (Sped Up | 4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "KxHe8d54DR0",
+      "title": "Narvent, 7vvch - Fake Love (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Rvnbs7zUXbE",
+      "title": "Narvent - Vintage Sadness (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "783EErid4Zs",
+      "title": "Narvent - Obsessed (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "e1tEjI00A0c",
+      "title": "Narvent, 7vvch - HAUNTED (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "TnS_QLY40Ko",
+      "title": "Narvent, Willix - Florescence (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "VX1XLLg1L8U",
+      "title": "Narvent, OBLXKQ - Partiality (4K AMV)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "JOUELP4mnCQ",
+      "title": "Narvent - Fade Into Darkness (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "Rlf9ymlrO2o",
+      "title": "TRVNSPORTER, Narvent, SKVLENT - Miss You (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "NdWrR1y-38M",
+      "title": "Narvent - Fainted (You're Wonderful | AMV)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "1cnR-iFl3D0",
+      "title": "Narvent, Nikkie - Real For Me (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "PJyHarnq9yQ",
+      "title": "Narvent - White Roses (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "vC2XDcabDtE",
+      "title": "Narvent - Way Back Home (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "-eeue4OUCHs",
+      "title": "Narvent - Lunar (Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "bR6tUvQ_ZJM",
+      "title": "Narvent - Vanished (Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "yyIdF7O4xuc",
+      "title": "Narvent - Strange Memory (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "4RcO7W-iT_U",
+      "title": "Narvent - Recall (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "gaL5MYeQ0PA",
+      "title": "Narvent, my!lane, Staarz - Worship Me (4K Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "EdJoojjGlcc",
+      "title": "Narvent, Pxlish Beatz - Daydream (Alternative Music Video)",
+      "channel": "Narvent",
+      "genre": "Global Hits",
+      "lang": "en"
+    },
+    {
+      "id": "iRtRElTBZk8",
+      "title": "Narvent, PHUNK$ - Avalanche (4K Music Video)",
       "channel": "Narvent",
       "genre": "Global Hits",
       "lang": "en"
